@@ -7,9 +7,10 @@ CartoDB Plugin for QGis. It allows to connect your CartoDB account with your fav
 ## Documentation
 * [QGIS Python Plugins Repository: Plugin: QGISCartoDB](https://plugins.qgis.org/plugins/QgisCartoDB/)
 * Connect your CartoDB Account with QGIS
-* Edit Data
-* Upload vector data
-* Create Visualizations
+* Edit, create or delete data from CartoDB using QGIS
+* Upload datasets to CartoDB
+* [Publish single or multilayer visualizations](https://github.com/gkudos/qgis-cartodb/wiki/Publish-single-or-multilayer-visualizations)
+
 
 ## Sponsors
 
