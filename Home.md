@@ -12,6 +12,8 @@ CartoDB Plugin for QGis. It allows to connect your CartoDB account with your fav
 
 ## Sponsors
 
-CartoDB
+This project was sponsored by:
+* CartoDB
+![CartoDB](https://cartodb-libs.global.ssl.fastly.net/cartodb.com/static/logos_full_cartodb_light.png)
 
-Kudos Ltda.
+* Kudos Ltda.
