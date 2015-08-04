@@ -12,18 +12,19 @@
 ![Api Key](https://lh3.googleusercontent.com/gZX5wLCkMdXEDt6tR2Lqu8OEkD4_Zurm041fyhc2tPs=w536-h279-no)
 
 
-To find your API key:
+* To find your API key:
 
-- Go to your CartoDB dashboard.
-- Click on your username in the top right corner, and select “Your API keys.”
-- Here, you can copy your API key,
+ * Go to your CartoDB dashboard
+ * Click on your username in the top right corner, and select “Your API keys”
+ * Here, you can copy your API key
 
 
 * Click "Save".  
 
 ![Connected Account](https://lh3.googleusercontent.com/g6l2XaMdQBml0jLfZHApKxsHzDj2YEYltjyzD7ZCuJw=w541-h210-no)
 
-* Select your username and click "Connect".  All buttons from QgisCartoDB toolbox  will be enabled.  (just in case, you will also see your CartoDB's avatar :blush: )
+* Select your username and click "Connect".  All buttons from QgisCartoDB toolbox  will be enabled.  
+(Just in case, you will also see your CartoDB's avatar :blush: )
 
 ![Enabled Toolbox](https://lh3.googleusercontent.com/N5ZYCslzuYdBOnP1g7aC9dLirVubLX9nxGZpbyuO1k0=w283-h50-no)
 
