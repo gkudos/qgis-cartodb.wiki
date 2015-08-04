@@ -20,14 +20,16 @@ This project was sponsored by:
 
 ### CartoDB
 
-![CartoDB](https://cartodb-libs.global.ssl.fastly.net/cartodb.com/static/logos_full_cartodb_light.png)
+[![CartoDB](https://cartodb-libs.global.ssl.fastly.net/cartodb.com/static/logos_full_cartodb_light.png)](https://cartodb.com/)
 
 Versions 0.1.x / 0.2
 
 
 ### Kudos Ltda.
 
-![Kudos Ltda](https://lh3.googleusercontent.com/63fyD2eSIM58HPj_rZfyjyVryahxPinVWWdzL7OvLvg=w640-h261-no)
+[![Kudos Ltda](https://lh3.googleusercontent.com/63fyD2eSIM58HPj_rZfyjyVryahxPinVWWdzL7OvLvg=w640-h261-no)](http://gkudos.com/)
+
+
 Version  0.1.0
 
 
