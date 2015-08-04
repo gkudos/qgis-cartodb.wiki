@@ -1,3 +1,7 @@
+## Supported Versions
+
+Minimum QGIS version:  2.4
+
 ## Recommended Installation
 
 ### From QGIS repositories
