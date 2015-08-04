@@ -84,14 +84,6 @@ In the following example we are going to publish a  visualization using categori
 
 ![CartoDB Editor](https://lh3.googleusercontent.com/iddwdx7LI-RxuH4tfzQa7ziaB3bniHU4qocEBji0TAQ=w979-h550-no)
 
-* Our Final Map
+* Our Final Map: http://cdb.io/1IKKNKD
 
-<iframe width="100%" height="520" frameborder="0" src="https://gkudos.cartodb.com/u/gkudostest/viz/e67ad632-3ae7-11e5-958d-0e9d821ea90d/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>
-
-
-
-
-![Public Map](https://lh3.googleusercontent.com/3_VCAUu3q1N2Y5-0bmCQ2T-PqLi4tMR5PsSytQ7S93Y=w809-h613-no)
-
-
-![Alt text](/path/to/img.jpg)
+[![Public Map](https://lh3.googleusercontent.com/3_VCAUu3q1N2Y5-0bmCQ2T-PqLi4tMR5PsSytQ7S93Y=w870-h659-no)](http://cdb.io/1IKKNKD)
