@@ -29,5 +29,5 @@ Versions 0.1.x / 0.2
 
 ### Kudos Ltda.
 
-![Kudos Ltda](http://kronista.co/projects/2015/logos/gkudos_color.jpg)
+![Kudos Ltda](https://lh3.googleusercontent.com/63fyD2eSIM58HPj_rZfyjyVryahxPinVWWdzL7OvLvg=w640-h261-no)
 Version  0.1.0
