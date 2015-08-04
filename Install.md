@@ -1,9 +1,20 @@
-## Install
+## Recommended Installation
 
 ### From QGIS repositories
 
-* Go to "Plugins -> Manage and Install Plugins"
+* Go to "Plugins" -> "Manage and Install Plugins"
+
+* Settings -> "Show also experimental plugins"
+
+![Settings](https://lh3.googleusercontent.com/nU7sM3poYcwcmBvq6-4YzJONA9W5lzI8Xx-bdKPt5RE=w832-h502-no)
+
 * Search for "CartoDB Plugin" in "Search"
+
+![Search](https://lh3.googleusercontent.com/_MwPU2IsU18KLoS9aU28-16nRAKnEU5z41ggQbDdmys=w936-h551-no)
+
+* Click "Install Plugin"
+
+## Manual Installation
 
 ### From git repository
 
