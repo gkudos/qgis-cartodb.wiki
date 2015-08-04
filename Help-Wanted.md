@@ -5,7 +5,7 @@
 Any idea, issue or comment?, Please open an issue with related label.
 Do You want to contribute? Fork this project and get to work. Your time and help is greatly appreciated.
 
-Please check our [Contributing Guide](CONTRIBUTING.md)
+Please check our [Contributing Guide](https://github.com/gkudos/qgis-cartodb/blob/master/CONTRIBUTING.md)
 
 ### Translate
 
