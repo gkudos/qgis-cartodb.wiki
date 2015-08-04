@@ -4,10 +4,10 @@
 
 CartoDB Plugin for QGis. It allows to connect your CartoDB account with your favorite opensource desktop GIS: QGIS.
 
-## Features:
-* Account Management
+## Documentation
+* Connect your CartoDB Account with QGIS
 * Edit Data
-* Upload Data
+* Upload vector data
 * Create Visualizations
 
 ## Sponsors
