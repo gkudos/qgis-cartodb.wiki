@@ -54,10 +54,44 @@ In the following example we are going to publish a  visualization using categori
 
 ![Styling](https://lh3.googleusercontent.com/PfUP3IvIP2b9UH5yTLltXSBQAwlQs-pQvGEk83DE6BU=w793-h613-no)
 
-### Publish visualization on CartoDB
+### Publish map on CartoDB
 
-![Alt text](/path/to/img.jpg)
+* From QgisCartoDB toolbox select "Create New Map"
 
-![Alt text](/path/to/img.jpg)
+![Create new map](https://lh3.googleusercontent.com/A4D_2UJnHhk1TrqxW7vxrbRMML5Uly62O-znd-kcxDs=w315-h88-no)
+
+* Type the title for your map and add move the layer "world_borders" from "available layers" to "Map Layers". Then Click "Create".
+
+![Create map dialog](https://lh3.googleusercontent.com/0n6uAns1hn6uJpaj2yi4c4egJ1x_ZWvI-94z2XLx-8E=w809-h470-no)
+
+* You will see the message "Map Created" after publishing process is completed.
+
+![Map Creation ok](https://lh3.googleusercontent.com/_u0IJ1_GDLdAp4y94aupuM7DB_e9IYgh_x_p6YJM6HY=w826-h448-no)
+
+* You will find the new map on your CartoDB account.  
+(By default your map is created using the privacy option "With link").  
+
+
+![New Map on CartoDB](https://lh3.googleusercontent.com/Y5mEzmDPG0_IWiNGHgNaPp7NvXIcDc9LWdbxX7ENzvU=w756-h531-no)
+
+* You can upload map settings using CartoDB Editor
+
+![CartoDB Editor](https://lh3.googleusercontent.com/czVZwd6So0G-iz1mHNRnTh6tY9vAP5Lpbf_jCHvC0j0=w536-h659-no)
+
+* Done! Your new map is available on the web.  (You can get the link or embed code using the "publish" button of CartoDB Editor)
+
+
+
+![CartoDB Editor](https://lh3.googleusercontent.com/iddwdx7LI-RxuH4tfzQa7ziaB3bniHU4qocEBji0TAQ=w979-h550-no)
+
+* Our Final Map
+
+<iframe width="100%" height="520" frameborder="0" src="https://gkudos.cartodb.com/u/gkudostest/viz/e67ad632-3ae7-11e5-958d-0e9d821ea90d/embed_map" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>
+
+
+
+
+![Public Map](https://lh3.googleusercontent.com/3_VCAUu3q1N2Y5-0bmCQ2T-PqLi4tMR5PsSytQ7S93Y=w809-h613-no)
+
 
 ![Alt text](/path/to/img.jpg)
