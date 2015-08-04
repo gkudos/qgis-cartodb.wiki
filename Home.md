@@ -46,3 +46,4 @@ Version  0.1.0
 * [QGISCartoDB: Plugin cartoDB para QGIS](http://mappinggis.com/2014/12/plugin-cartodb-para-qgis//)
 * [QGIS con CartoDB - Parte I](http://carbajallosa.blogspot.com/2014/09/qgis-con-cartodb-parte-i.html/)
 * [QGIS con CartoDB - Parte II](http://carbajallosa.blogspot.com/2014/09/qgis-con-cartodb-parte-ii.html/)
+* [Primeras pruebas de QGIS con CartoDB ](http://geoactivismo.org/2014/11/19/primeras-pruebas-en-cartodb-con-los-homicidios-en-medellin/)
