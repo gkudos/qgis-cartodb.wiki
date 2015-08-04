@@ -6,6 +6,7 @@ CartoDB Plugin for QGis. It allows to connect your CartoDB account with your fav
 
 ## Documentation
 * [Install](https://github.com/gkudos/qgis-cartodb/wiki/Install)
+* [Limitations](https://github.com/gkudos/qgis-cartodb/wiki/Limitations)
 * Connect your CartoDB Account with QGIS
 * Edit, create or delete data from CartoDB using QGIS
 * Upload datasets to CartoDB
