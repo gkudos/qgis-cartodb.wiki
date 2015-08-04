@@ -12,9 +12,7 @@ CartoDB Plugin for QGis. It allows to connect your CartoDB account with your fav
 * [Publish single or multilayer visualizations](https://github.com/gkudos/qgis-cartodb/wiki/Publish-single-or-multilayer-visualizations)
 
 
-## Related Links
 
-* [QGIS Python Plugins Repository: Plugin: QGISCartoDB](https://plugins.qgis.org/plugins/QgisCartoDB/)
 
 ## Sponsors
 
@@ -31,3 +29,20 @@ Versions 0.1.x / 0.2
 
 ![Kudos Ltda](https://lh3.googleusercontent.com/63fyD2eSIM58HPj_rZfyjyVryahxPinVWWdzL7OvLvg=w640-h261-no)
 Version  0.1.0
+
+
+## Related Links
+
+### English
+
+* [QGIS Python Plugins Repository: Plugin: QGISCartoDB](https://plugins.qgis.org/plugins/QgisCartoDB/)
+* [CartoDB and QGIS illustrate the exciting convergence between web hosted and desktop GIS](https://ieqgis.wordpress.com/2014/11/12/cartodb-wins-in-best-european-web-entrepreneur-of-the-year-awards/)
+* [Edit CartoDB Data Using QGIS](http://gkudos.com/blog/2014/09/23/Edit--CartoDB-Data-Using-QGIS/)
+* [Workshop: Mapping with QGIS](http://dh.rutgers.edu/mapping-with-qgis/)
+
+
+### Spanish
+
+* [QGISCartoDB: Plugin cartoDB para QGIS](http://mappinggis.com/2014/12/plugin-cartodb-para-qgis//)
+* [QGIS con CartoDB - Parte I](http://carbajallosa.blogspot.com/2014/09/qgis-con-cartodb-parte-i.html/)
+* [QGIS con CartoDB - Parte II](http://carbajallosa.blogspot.com/2014/09/qgis-con-cartodb-parte-ii.html/)
