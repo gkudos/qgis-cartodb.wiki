@@ -6,29 +6,25 @@
 
 ![Connection Manager](https://lh3.googleusercontent.com/pn-aPrfx3w0AtUHWC5Lh6z6doeoIGGKQVggQH6YFSLU=w552-h216-no)
 
+* Type your CartoDB username and Api Key
+(Check "Multiuser Account" if you have an enteprise account )
+
+![Api Key](https://lh3.googleusercontent.com/gZX5wLCkMdXEDt6tR2Lqu8OEkD4_Zurm041fyhc2tPs=w536-h279-no)
 
 
- plugin, click on CartoDB username: ![Connections](images/open_connections.png?raw=true "Connections")
+To find your API key:
 
-This open dialog:
-
-![Dialog 1](images/dialog1.png?raw=true "Connection Manager")
-
-#### Creating new connection
-
-Click on "New" button.
-
-![Dialog 2](images/dialog2.png?raw=true "New Connection")
-
-Add your CartoDB account. Your api key is in:
-
-    https://[youraccount].cartodb.com/your_apps
-
-Click on "Save" button.
+- Go to your CartoDB dashboard.
+- Click on your username in the top right corner, and select “Your API keys.”
+- Here, you can copy your API key,
 
 
+* Click "Save".  
 
+![Connected Account](https://lh3.googleusercontent.com/g6l2XaMdQBml0jLfZHApKxsHzDj2YEYltjyzD7ZCuJw=w541-h210-no)
 
-![Alt text](/path/to/img.jpg)
-![Alt text](/path/to/img.jpg)
-![Alt text](/path/to/img.jpg)
+* Select your username and click "Connect".  All buttons from QgisCartoDB toolbox  will be enabled.  (just in case, you will also see your CartoDB's avatar :blush: )
+
+![Enabled Toolbox](https://lh3.googleusercontent.com/N5ZYCslzuYdBOnP1g7aC9dLirVubLX9nxGZpbyuO1k0=w283-h50-no)
+
+* Now you are ready to start mapping using Qgis and CartoDB! :bulb:
