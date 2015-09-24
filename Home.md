@@ -1,6 +1,6 @@
 ![QGis CartoDB](https://raw.githubusercontent.com/gkudos/qgis-cartodb/master/images/logo.jpg "QGis CartoDB")
 
-# QGISCartoDB
+# CartoDB plugin for QGIS
 
 CartoDB Plugin for QGis. It allows to connect your CartoDB account with your favorite opensource desktop GIS: QGIS.
 
