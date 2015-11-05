@@ -40,6 +40,7 @@ Version  0.1.0
 
 ### English
 
+* [Now You Can Work with CartoDB in QGIS](http://blog.cartodb.com/qgis-plugin/)
 * [QGIS Python Plugins Repository: Plugin: QGISCartoDB](https://plugins.qgis.org/plugins/QgisCartoDB/)
 * [CartoDB and QGIS illustrate the exciting convergence between web hosted and desktop GIS](https://ieqgis.wordpress.com/2014/11/12/cartodb-wins-in-best-european-web-entrepreneur-of-the-year-awards/)
 * [Edit CartoDB Data Using QGIS](http://gkudos.com/blog/2014/09/23/Edit--CartoDB-Data-Using-QGIS/)
