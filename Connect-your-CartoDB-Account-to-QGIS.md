@@ -35,3 +35,5 @@ After the [QGIS plugin installation](https://github.com/gkudos/qgis-cartodb/wiki
  The CartoDB plugin is connected to QGIS and all buttons from the CartoDB toolbox are enabled. You will see your CartoDB username, and avatar, from the QGIS Web Toolbar. You can start mapping!
 
  ![CartoDB Plugin Enabled](https://drive.google.com/uc?id=0B2KuCkT61LCXVFdNNWd2cV9aOUk)
+
+You can add layers, upload layers, create a new map, define MetaSearch services, and open the Python Console from the CartoDB toolbox.
