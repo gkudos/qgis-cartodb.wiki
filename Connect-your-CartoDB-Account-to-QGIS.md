@@ -36,4 +36,6 @@ After the [QGIS plugin installation](https://github.com/gkudos/qgis-cartodb/wiki
 
  ![CartoDB Plugin Enabled](https://drive.google.com/uc?id=0B2KuCkT61LCXVFdNNWd2cV9aOUk)
 
-You can add layers, upload layers, create a new map, define MetaSearch services, and open the Python Console from the CartoDB toolbox.
+You can add layers, upload layers, create a new map, define MetaSearch services, and open the Python Console from the CartoDB toolbox.  **Tip:** You can also access the CartoDB plugin options from the Web menu in QGIS.
+
+ ![CartoDB options from QGIS Web Menu](https://drive.google.com/uc?id=0B2KuCkT61LCXUmpOdVlmNi03UnM)
