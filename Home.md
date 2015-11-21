@@ -45,7 +45,7 @@ Version  0.1.0
 * [CartoDB and QGIS illustrate the exciting convergence between web hosted and desktop GIS](https://ieqgis.wordpress.com/2014/11/12/cartodb-wins-in-best-european-web-entrepreneur-of-the-year-awards/)
 * [Edit CartoDB Data Using QGIS](http://gkudos.com/blog/2014/09/23/Edit--CartoDB-Data-Using-QGIS/)
 * [Workshop: Mapping with QGIS](http://dh.rutgers.edu/mapping-with-qgis/)
-
+* [Video: Combining CartoDb and QGIS](https://www.youtube.com/watch?v=OP-d7RWZYAY)
 
 ### Spanish
 
