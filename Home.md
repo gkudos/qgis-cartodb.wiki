@@ -46,6 +46,7 @@ Version  0.1.0
 * [Edit CartoDB Data Using QGIS](http://gkudos.com/blog/2014/09/23/Edit--CartoDB-Data-Using-QGIS/)
 * [Workshop: Mapping with QGIS](http://dh.rutgers.edu/mapping-with-qgis/)
 * [Video: Combining CartoDb and QGIS](https://www.youtube.com/watch?v=OP-d7RWZYAY)
+* [University of Kentucky - Map671 - Introduction To New Mapping: Module 08: Integrating Qgis With Cartodb](http://newmapsplus.uky.edu/map671-introduction-new-mapping)
 
 ### Spanish
 
