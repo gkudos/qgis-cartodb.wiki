@@ -2,7 +2,7 @@ Once the [CartoDB plugin](https://github.com/gkudos/qgis-cartodb/wiki/Connect-yo
 
 #### Adding CartoDB Layer
 
-* From the CartoDB toolbox (located on the QGIS Web Toolbar, in QGIS >= 2.12 on the Layers Toolbar), click *Add CartoDB Layer*
+* From the CartoDB toolbox (located on the QGIS Web Toolbar) or from the Layers Toolbar in QGIS >= 2.12 (Left side), click *Add CartoDB Layer*
 
   ![Add CartoDB Layer icon](https://drive.google.com/uc?id=0B2KuCkT61LCXQWx5UndRNjFGM1k)
 
